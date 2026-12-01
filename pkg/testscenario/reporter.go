@@ -1,8 +1,9 @@
 package testscenario
 
-
 import (
-	"encoding/json"
+	jsonv1 "encoding/json"
+	"encoding/json/jsontext"
+	"encoding/json/v2"
 	"fmt"
 	"io"
 	"strings"
@@ -236,7 +237,7 @@ func FormatResultJSON(r ScenarioResult) string {
 		}
 		jr.Steps = append(jr.Steps, js)
 	}
-	data, _ := json.MarshalIndent(jr, "", "  ")
+	data, _ := json.Marshal(jr, jsonv1.DefaultOptionsV1(), jsontext.WithIndent("  "))
 	return string(data) + "\n"
 }
 
