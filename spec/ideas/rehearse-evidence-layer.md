@@ -14,7 +14,7 @@ status: Draft
 
 ## Problem Statement
 
-How might Rehearse become the deterministic proof layer for acceptance criteria — valuable alone, differentiated inside the SpecScore stack?
+How might Rehearse become the deterministic proof layer for acceptance criteria — valuable alone, differentiated inside the SpecsCore stack?
 
 ## Context
 
@@ -23,7 +23,7 @@ How might Rehearse become the deterministic proof layer for acceptance criteria 
 - **Code:** prototype. Tags v0.1.0–v0.2.0; 10 of 24 Go files are tests; markdown scenarios with executable Bash/Python/SQL/Starlark blocks run via a standalone binary. Dormant since 2026-06-12.
 - **Distribution:** none — git tags only; no brew/scoop/winget, no install docs. Module path is `github.com/synchestra-io/rehearse` (orphaned by the Synchestra parking, 2026-07-09).
 - **Adoption:** zero consumers across ~190 local repos (2026-07 ecosystem review).
-- **Accidental validation:** the SpecScore Studio Phase-0 build (2026-07-10, specscore-cli `spec/features/cli/studio/index/_tests/`) produced **11 agent-authored executable markdown scenarios** — `Verifies:` AC identity in frontmatter + fenced Bash asserting exit codes/output against a real binary, all passing, authored without being told to "use Rehearse." The *shape* (scenario-as-file, colocated with the spec, AC-addressable, deterministic) emerged naturally; the Rehearse *runner* was not needed. This is the load-bearing observation: the value is the **binding**, not the runner.
+- **Accidental validation:** the SpecsCore Studio Phase-0 build (2026-07-10, specscore-cli `spec/features/cli/studio/index/_tests/`) produced **11 agent-authored executable markdown scenarios** — `Verifies:` AC identity in frontmatter + fenced Bash asserting exit codes/output against a real binary, all passing, authored without being told to "use Rehearse." The *shape* (scenario-as-file, colocated with the spec, AC-addressable, deterministic) emerged naturally; the Rehearse *runner* was not needed. This is the load-bearing observation: the value is the **binding**, not the runner.
 - **Founder framing (verbatim, 2026-07-10):** imagined as "markdown scripting for deterministic testing," stuck as "a format for AI-agent verification," interested in Postman-like deterministic HTTP checks. Also: Rehearse "was imagined as a product that can stay on its own" — the standalone-vs-stack question must be answered deliberately, not drifted into.
 
 ### Prior art
@@ -34,8 +34,8 @@ How might Rehearse become the deterministic proof layer for acceptance criteria 
 
 **Reposition Rehearse as the acceptance-evidence layer: standalone-capable, stack-native** (the dalgo/inGitDB layering pattern). Two layers, deliberately:
 
-1. **Core (standalone product, small and honest):** the scenario format + a thin runner. A scenario is a markdown file with fenced step blocks: `bash` (exists today, the escape hatch), and new **declarative check blocks** — `http` first (request + asserted status/headers/JSONPath, variables + captures for Postman-style chaining), later `sql` and `file` asserts. For HTTP, **embed Hurl syntax verbatim and delegate execution to the hurl binary when present** (bundle-or-detect); do NOT build an HTTP client — the "don't reinvent the driver" discipline. This layer runs in any repo with zero SpecScore knowledge. Standalone value: git-native, review-able, agent-authorable executable checks.
-2. **Stack integrations (the differentiation and the strategic slot):** inside SpecScore-managed repos, scenarios bind to acceptance criteria (`Verifies: <feature>#ac:<slug>` frontmatter — the convention the 11 Studio scenarios already use), live in `spec/features/<slug>/_tests/`, run via **`specscore rehearse run`** (folded into specscore-cli — instantly rides the existing brew/scoop/winget channels and ends the module-path orphanhood), and emit **per-AC pass/fail results as `verified-behavior` facts** into SpecScore Studio's evidence ladder (the top confidence tier of the Studio design, `specstudio-skills/spec/research/studio-design-2026-07/03-entity-and-evidence-model.md`). Rehearse becomes the *producer of the stack's highest-grade evidence* — a slot nothing else fills, completing the loop: SpecScore specifies → `Verifies:` trailers trace → Rehearse proves → Studio serves the proof.
+1. **Core (standalone product, small and honest):** the scenario format + a thin runner. A scenario is a markdown file with fenced step blocks: `bash` (exists today, the escape hatch), and new **declarative check blocks** — `http` first (request + asserted status/headers/JSONPath, variables + captures for Postman-style chaining), later `sql` and `file` asserts. For HTTP, **embed Hurl syntax verbatim and delegate execution to the hurl binary when present** (bundle-or-detect); do NOT build an HTTP client — the "don't reinvent the driver" discipline. This layer runs in any repo with zero SpecsCore knowledge. Standalone value: git-native, review-able, agent-authorable executable checks.
+2. **Stack integrations (the differentiation and the strategic slot):** inside SpecsCore-managed repos, scenarios bind to acceptance criteria (`Verifies: <feature>#ac:<slug>` frontmatter — the convention the 11 Studio scenarios already use), live in `spec/features/<slug>/_tests/`, run via **`specscore rehearse run`** (folded into specscore-cli — instantly rides the existing brew/scoop/winget channels and ends the module-path orphanhood), and emit **per-AC pass/fail results as `verified-behavior` facts** into SpecsCore Studio's evidence ladder (the top confidence tier of the Studio design, `specstudio-skills/spec/research/studio-design-2026-07/03-entity-and-evidence-model.md`). Rehearse becomes the *producer of the stack's highest-grade evidence* — a slot nothing else fills, completing the loop: SpecsCore specifies → `Verifies:` trailers trace → Rehearse proves → Studio serves the proof.
 
 **Why coupling is intentional** (founder asked): (a) differentiation exists only via the AC binding — unbound Rehearse is a worse Hurl; (b) solo-founder GTM economics — the stack shares one funnel, a fifth standalone dev-tool brand repeats the under-marketed-tools pattern the ecosystem review flagged; (c) the need is asymmetric — the world has test runners, the stack lacks an evidence producer. The two-layer design keeps the standalone door open cheaply without splitting focus.
 
@@ -78,7 +78,7 @@ v0.3 as above, timeboxed to one focused week of agent-days: fold-in, Hurl-embedd
 | Should-be-true | Studio ingestion of results as verified-behavior facts is a thin adapter | v0.4; reuse the INGR/JSON patterns from studio index |
 | Might-be-true | Standalone core attracts external users organically | watch stars/installs post-v1; no push before that |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** `cli/rehearse/run`, `cli/rehearse/new`, `studio` results adapter (in specscore-cli); format spec feature in this repo.
 - **Existing Features affected:** `cli/studio/index` (adapter #5 for results ingestion); specstudio:implement (scenario-authoring instruction).

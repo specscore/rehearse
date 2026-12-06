@@ -244,7 +244,7 @@ a:hover { color: var(--mark-red); }
   .status__inner { flex-direction: column; gap: 0.5rem; }
 }
 
-/* Pointer from the payoff to the full SpecScore artifact-tree example. */
+/* Pointer from the payoff to the full SpecsCore artifact-tree example. */
 .payoff-note {
   margin-top: var(--space-3, 1rem);
   font-size: 0.9rem;

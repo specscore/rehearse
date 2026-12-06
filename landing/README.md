@@ -1,6 +1,6 @@
 # Rehearse landing page
 
-A modest, honest landing page for **Rehearse** — SpecScore's acceptance-evidence
+A modest, honest landing page for **Rehearse** — SpecsCore's acceptance-evidence
 layer. This replaces the "Coming Soon" stub now that Rehearse has real, shipped
 capabilities to show.
 
