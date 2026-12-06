@@ -71,7 +71,7 @@ Nested parse + per-branch execution + per-case reporting for a two-branch exampl
 2. The nested outline reads better *to BAs and devs both* than flat — the core "sellable" bet.
 3. Shared `## Given` setup semantics (run once vs per-branch, isolation) are unambiguous.
 
-## SpecScore Integration
+## SpecsCore Integration
 
 Per-case `Verifies:` and evidence flow into Studio as they do per-scenario today, just finer-grained. AC-centric grouping stays a generated view (many-to-many between cases and ACs).
 
