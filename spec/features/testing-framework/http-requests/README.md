@@ -187,4 +187,4 @@ Content-Type: application/json
 - Should there be a way to define base URLs or common headers at the scenario level to avoid repeating them per step?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

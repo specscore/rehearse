@@ -159,4 +159,4 @@ Validated 12 scenarios, 34 ACs — no errors.
 None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

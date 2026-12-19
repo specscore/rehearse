@@ -15,7 +15,7 @@ later; honesty and simplicity come first.
 | `index.html` | The home page. Self-contained; the only local asset is `style.css`. |
 | `about/tech-stack/index.html` | The English technology page. |
 | `robots.txt`, `sitemap.xml` | Discovery for both public pages. |
-| `style.css`  | Editorial styling — sibling of specscore.md (paper/ink, hairlines, ~5 colours, no gradients, no dark mode). Rehearse's accent is `--mark-red`, the prompter's correction ink. |
+| `style.css`  | Editorial styling — sibling of specscore.org (paper/ink, hairlines, ~5 colours, no gradients, no dark mode). Rehearse's accent is `--mark-red`, the prompter's correction ink. |
 
 The page describes only what actually works today (shipped in the
 [`specscore-cli`](https://github.com/specscore/specscore-cli) runtime): real

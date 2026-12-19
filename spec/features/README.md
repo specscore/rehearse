@@ -29,4 +29,4 @@ The `rehearse` command-line interface. Follows a `rehearse <action>` pattern wit
 None at this time.
 
 ---
-*This document follows the https://specscore.md/features-index-specification*
+*This document follows the https://specscore.org/features-index-specification*

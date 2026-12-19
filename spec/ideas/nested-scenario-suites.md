@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 
@@ -81,4 +81,4 @@ Per-case `Verifies:` and evidence flow into Studio as they do per-scenario today
 - Do we allow multiple `## Given`s (peer contexts) in one file, or one root Given per file?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

@@ -73,4 +73,4 @@ Scenario files are identified by the `.test.md` extension. Files without this ex
 None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

@@ -260,4 +260,4 @@ rehearse run spec/features/testing-framework/test-runner/_tests/ --run-manual-te
 - Should the runner cache parsed AC files across steps that reference the same feature, or re-parse each time for simplicity?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
