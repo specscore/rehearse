@@ -175,4 +175,4 @@ Not defined yet.
 - Should there be a `rehearse ac list` CLI command for listing ACs across features?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

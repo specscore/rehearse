@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 
@@ -101,4 +101,4 @@ SpecsCore cedes AC/scenario *format* ownership to Rehearse (default, swappable p
 - Root decision to record when validated: *"SpecsCore cedes the AC + scenario format to Rehearse; Rehearse is standalone-capable with pluggable AC sources, SpecsCore default."* (An ADR, once the MVP validates the direction.)
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

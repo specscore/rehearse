@@ -267,4 +267,4 @@ Not defined yet.
 - Should inline assertion failures be reported as individual step sub-items, or as a collapsed summary showing only the count of passed/failed assertions?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

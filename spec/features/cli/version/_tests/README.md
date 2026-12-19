@@ -11,4 +11,4 @@ Feature-scoped test scenarios for [`rehearse version`](../README.md).
 None at this time.
 
 ---
-*This document follows the https://specscore.md/scenarios-index-specification*
+*This document follows the https://specscore.org/scenarios-index-specification*

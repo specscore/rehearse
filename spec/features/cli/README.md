@@ -81,4 +81,4 @@ Acceptance criteria are defined at the per-command level. See each command's spe
 None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

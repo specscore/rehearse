@@ -1,13 +1,13 @@
 /* ==========================================================================
    Rehearse — landing page styles.
-   Sibling of specscore.md's editorial register: paper and ink, hairlines,
+   Sibling of specscore.org's editorial register: paper and ink, hairlines,
    ~5 colours, no gradients, no rounded boxes, no decorative icons, no dark mode.
-   Palette and type tokens are shared with specscore.md so the pages read as
+   Palette and type tokens are shared with specscore.org so the pages read as
    a family; Rehearse takes mark-red as its own accent (the prompter's ink).
    ========================================================================== */
 
 :root {
-  /* --- Palette (shared with specscore.md) --- */
+  /* --- Palette (shared with specscore.org) --- */
   --cream: #f6efdc;
   --cream-2: #f1e8d0;
   --surface: #ffffff;
@@ -19,7 +19,7 @@
   --mark-red: #c41e3a;   /* Rehearse's accent — the correction ink */
   --ink-blue: #1e54c4;
 
-  /* --- Type (shared with specscore.md) --- */
+  /* --- Type (shared with specscore.org) --- */
   --font-display: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
   --font-code: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;

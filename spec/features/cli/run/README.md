@@ -105,4 +105,4 @@ All exit codes follow the shared [CLI exit code contract](../README.md#exit-code
 None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
